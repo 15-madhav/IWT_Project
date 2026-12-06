@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft – Cloud, Computers, Apps &amp; Gaming</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Hidden Toggles for Pure CSS Interactivity -->
+  <input type="checkbox" id="toggle-megamenu" class="state-toggle" />
+  <input type="checkbox" id="toggle-search" class="state-toggle" />
+  <input type="checkbox" id="toggle-mobile-nav" class="state-toggle" />
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <!-- Left: Hamburger (Mobile) + Brand Logo + Primary Links -->
+      <div class="nav-left">
+        <label for="toggle-mobile-nav" class="mobile-menu-btn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <a href="#" class="brand">
+          <div class="ms-logo">
+            <span class="sq-red"></span>
+            <span class="sq-green"></span>
+            <span class="sq-blue"></span>
+            <span class="sq-yellow"></span>
+          </div>
+          <span class="brand-name">Microsoft</span>
+        </a>
+
+        <nav class="primary-nav">
+          <a href="#" target="_blank">Microsoft 365</a>
+          <a href="#" target="_blank">Teams</a>
+          <a href="#" target="_blank">Copilot</a>
+          <a href="#" target="_blank">Windows</a>
+          <a href="#" target="_blank">Surface</a>
+          <a href="#" target="_blank">Xbox</a>
+          <a href="#" target="_blank">Support</a>
+        </nav>
+      </div>
+
+      <!-- Right: All Microsoft, Search, Cart, Sign In -->
+      <div class="nav-right">
+        <label for="toggle-megamenu" target="_blank" class="nav-action mega-trigger">
+          All Microsoft <span class="chevron">&#9662;</span>
+        </label>
+
+        <label for="toggle-search" class="nav-action">
+          <span class="hide-mobile">Search</span> &#128269;
+        </label>
+
+        <a href="#" class="nav-action">
+          <span class="hide-mobile">Cart</span> &#128722;
+        </a>
+
+        <a href="#" class="nav-action signin-btn">
+          <span class="hide-mobile">Sign in</span>
+          <span class="avatar-circle">&#128100;</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Pure CSS Search Overlay Bar -->
+    <div class="search-overlay">
+      <div class="container search-box-wrapper">
+        <input type="text" placeholder="Search Microsoft.com" aria-label="Search Microsoft.com" />
+        <label for="toggle-search" class="cancel-search">Cancel</label>
+      </div>
+    </div>
+
+    <!-- Pure CSS All Microsoft Mega-Menu -->
+    <div class="mega-menu">
+      <div class="container mega-grid">
+        <div class="mega-col">
+          <h4>Software</h4>
+          <ul>
+            <li><a href="#">Windows Apps</a></li>
+            <li><a href="#">AI</a></li>
+            <li><a href="#">OneDrive</a></li>
+            <li><a href="#">Outlook</a></li>
+            <li><a href="#">Skype</a></li>
+            <li><a href="#">OneNote</a></li>
+            <li><a href="#">Microsoft Teams</a></li>
+          </ul>
+        </div>
+        <div class="mega-col">
+          <h4>PCs &amp; Devices</h4>
+          <ul>
+            <li><a href="#">Shop Xbox</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="mega-col">
+          <h4>Entertainment</h4>
+          <ul>
+            <li><a href="#">Xbox Game Pass Ultimate</a></li>
+            <li><a href="#">Xbox games</a></li>
+            <li><a href="#">PC games</a></li>
+            <li><a href="#">Windows digital games</a></li>
+          </ul>
+        </div>
+        <div class="mega-col">
+          <h4>Business</h4>
+          <ul>
+            <li><a href="#">Microsoft Cloud</a></li>
+            <li><a href="#">Microsoft Security</a></li>
+            <li><a href="#">Azure</a></li>
+            <li><a href="#">Dynamics 365</a></li>
+            <li><a href="#">Microsoft 365 for business</a></li>
+            <li><a href="#">Microsoft Industry</a></li>
+            <li><a href="#">Microsoft Power Platform</a></li>
+            <li><a href="#">Windows 365</a></li>
+          </ul>
+        </div>
+        <div class="mega-col">
+          <h4>Developer &amp; IT</h4>
+          <ul>
+            <li><a href="#">Developer Center</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Microsoft Learn</a></li>
+            <li><a href="#">Microsoft Tech Community</a></li>
+            <li><a href="#">Azure Marketplace</a></li>
+            <li><a href="#">AppSource</a></li>
+            <li><a href="#">Visual Studio</a></li>
+          </ul>
+        </div>
+        <div class="mega-col">
+          <h4>Other</h4>
+          <ul>
+            <li><a href="#">Free downloads &amp; security</a></li>
+            <li><a href="#">Education</a></li>
+            <li><a href="#">Gift cards</a></li>
+            <li><a href="#">Licensing</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-footer">
+        <a href="#">VIEW SITEMAP &rsaquo;</a>
+      </div>
+    </div>
+
+    <!-- Pure CSS Mobile Drawer -->
+    <nav class="mobile-drawer">
+      <a href="#">Microsoft 365</a>
+      <a href="#">Teams</a>
+      <a href="#">Copilot</a>
+      <a href="#">Windows</a>
+      <a href="#">Surface</a>
+      <a href="#">Xbox</a>
+      <a href="#">Support</a>
+    </nav>
+  </header>
+
+  <!-- Pure CSS Hero Carousel (2 Slides Controlled via Radio Buttons) -->
+  <section class="hero-carousel">
+    <input type="radio" name="hero-slide" id="slide-1" checked class="state-toggle" />
+    <input type="radio" name="hero-slide" id="slide-2" class="state-toggle" />
+
+    <div class="slides-wrapper">
+      <!-- Slide 1: Surface Pro -->
+      <div class="slide slide-one">
+        <div class="container slide-grid">
+          <div class="slide-text">
+            <span class="tag-new">New</span>
+            <h1>Meet Surface Pro</h1>
+            <p>
+              This laptop's unrivalled flexibility and AI features like Live Captions
+              and Cocreator enable you to do more than you ever imagined.
+            </p>
+            <div class="slide-actions">
+              <a href="#" class="btn btn-blue">Learn more</a>
+              <a href="#" class="link-cta">Shop Surface devices <span>&rsaquo;</span></a>
+            </div>
+          </div>
+          <div class="slide-visual">
+            <img
+              src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=1000&q=85"
+              alt="Surface Pro Copilot+ PC"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Microsoft 365 -->
+      <div class="slide slide-two">
+        <div class="container slide-grid">
+          <div class="slide-text">
+            <span class="tag-new">Copilot+</span>
+            <h1>Achieve the extraordinary with Microsoft 365</h1>
+            <p>
+              Get cloud storage, advanced security, and AI-powered productivity apps
+              across all your devices in one unified plan.
+            </p>
+            <div class="slide-actions">
+              <a href="#" class="btn btn-blue">For 1 person</a>
+              <a href="#" class="link-cta">For up to 6 people <span>&rsaquo;</span></a>
+            </div>
+          </div>
+          <div class="slide-visual">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=85"
+              alt="Microsoft 365 Productivity"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <div class="carousel-controls">
+      <label for="slide-1" class="ctrl-arrow" title="Previous slide">&lsaquo;</label>
+      <label for="slide-1" class="dot dot-1" title="Slide 1"></label>
+      <label for="slide-2" class="dot dot-2" title="Slide 2"></label>
+      <label for="slide-2" class="ctrl-arrow" title="Next slide">&rsaquo;</label>
+    </div>
+  </section>
+
+  <!-- Quick Links Bar -->
+  <section class="quick-links">
+    <div class="container quick-row">
+      <a href="#" class="quick-card">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#1a1a1a" stroke-width="1.6">
+          <rect x="3" y="3" width="8" height="8"></rect>
+          <rect x="13" y="3" width="8" height="8"></rect>
+          <rect x="3" y="13" width="8" height="8"></rect>
+          <rect x="13" y="13" width="8" height="8"></rect>
+        </svg>
+        <span>Choose your Microsoft 365</span>
+      </a>
+
+      <a href="#" class="quick-card">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#1a1a1a" stroke-width="1.6">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M7.5 7.5c3 2.5 6 6.5 9 9"></path>
+          <path d="M16.5 7.5c-3 2.5-6 6.5-9 9"></path>
+        </svg>
+        <span>Shop Xbox</span>
+      </a>
+
+      <a href="#" class="quick-card">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#1a1a1a" stroke-width="1.6">
+          <rect x="2" y="4" width="20" height="13" rx="1"></rect>
+          <path d="M8 21h8M12 17v4"></path>
+        </svg>
+        <span>Get Windows 11</span>
+      </a>
+
+      <a href="#" class="quick-card">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#1a1a1a" stroke-width="1.6">
+          <rect x="4" y="3" width="16" height="14" rx="1.5"></rect>
+          <path d="M2 20h20"></path>
+        </svg>
+        <span>Explore Surface devices</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Consumer Product Cards -->
+  <section class="products-section">
+    <div class="container">
+      <div class="grid-4">
+        <!-- Card 1 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=640&q=80"
+              alt="Surface Laptop"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Surface Laptop, Copilot+ PC</h3>
+            <p>
+              Unlock AI features like Live Captions and Cocreator with this
+              exceptionally powerful laptop.
+            </p>
+            <a href="#" class="btn btn-blue">Learn more</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=640&q=80"
+              alt="Xbox Series X"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Xbox Series X</h3>
+            <p>The fastest, most powerful Xbox ever built for next-gen console gaming.</p>
+            <a href="#" class="btn btn-blue">Shop Xbox Series X</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=80"
+              alt="Microsoft 365"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Maximise the everyday with Microsoft 365</h3>
+            <p>
+              Get online protection, secure cloud storage and innovative apps
+              designed to fit your needs.
+            </p>
+            <div class="card-links">
+              <a href="#" class="btn btn-blue">For one person</a>
+              <a href="#" class="link-cta">For up to six people <span>&rsaquo;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=640&q=80"
+              alt="Microsoft Copilot"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Unlock your potential with Microsoft Copilot</h3>
+            <p>
+              Get things done faster and unleash your creativity with the power
+              of AI anywhere you go.
+            </p>
+            <a href="#" class="btn btn-blue">Download the Copilot app</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full-Width Xbox Game Pass Banner -->
+  <section class="promo-section">
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-box">
+          <h2>Xbox Game Pass Ultimate</h2>
+          <p>
+            Play new games on day one. Plus, enjoy hundreds of high-quality
+            games with friends on console and PC.
+          </p>
+          <a href="#" class="btn btn-blue">Join now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- For Business Section -->
+  <section class="products-section">
+    <div class="container">
+      <h2 class="section-title">For business</h2>
+      <div class="grid-4">
+        <!-- Business Card 1 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=640&q=80"
+              alt="Surface for Business"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Surface for Business</h3>
+            <p>
+              No matter what you do, there’s a Surface to help you accomplish it.
+            </p>
+            <a href="#" class="btn btn-blue">Shop now</a>
+          </div>
+        </article>
+
+        <!-- Business Card 2 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=640&q=80"
+              alt="Microsoft 365 Copilot"
+            />
+          </div>
+          <div class="card-content">
+            <span class="tag-new">New</span>
+            <h3>Microsoft 365 Copilot</h3>
+            <p>
+              Save time and focus on the things that matter most with AI in
+              Microsoft 365 for business.
+            </p>
+            <a href="#" class="btn btn-blue">Learn more</a>
+          </div>
+        </article>
+
+        <!-- Business Card 3 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=80"
+              alt="Microsoft Teams"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Get Microsoft Teams for your business</h3>
+            <p>
+              Online meetings, chat, real-time collaboration, and shared cloud
+              storage – all in one place.
+            </p>
+            <a href="#" class="btn btn-blue">Find the right plan</a>
+          </div>
+        </article>
+
+        <!-- Business Card 4 -->
+        <article class="product-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=80"
+              alt="Windows 11 for Business"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Windows 11 for business</h3>
+            <p>
+              Designed for hybrid work. Powerful for employees. Consistent for
+              IT. Secure for all.
+            </p>
+            <a href="#" class="btn btn-blue">Learn more</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Follow & Back-to-Top Bar -->
+  <section class="social-section">
+    <div class="container social-row">
+      <div class="social-links">
+        <span>Follow Microsoft</span>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="YouTube">&#9654;</a>
+      </div>
+      <a href="#" class="btn-top">&uarr; Back to top</a>
+    </div>
+  </section>
+
+  <!-- 6-Column Footer -->
+  <footer class="site-footer">
+    <div class="container footer-columns">
+      <div class="f-col">
+        <h4>What's new</h4>
+        <ul>
+          <li><a href="#">Surface Pro</a></li>
+          <li><a href="#">Surface Laptop</a></li>
+          <li><a href="#">Microsoft Copilot</a></li>
+          <li><a href="#">Microsoft 365</a></li>
+          <li><a href="#">Explore Microsoft products</a></li>
+          <li><a href="#">Windows 11 apps</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Microsoft Store</h4>
+        <ul>
+          <li><a href="#">Account profile</a></li>
+          <li><a href="#">Download Center</a></li>
+          <li><a href="#">Microsoft Store Support</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Order tracking</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Education</h4>
+        <ul>
+          <li><a href="#">Microsoft in education</a></li>
+          <li><a href="#">Devices for education</a></li>
+          <li><a href="#">Microsoft Teams for Education</a></li>
+          <li><a href="#">Microsoft 365 Education</a></li>
+          <li><a href="#">Office Education</a></li>
+          <li><a href="#">Educator training and development</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Business</h4>
+        <ul>
+          <li><a href="#">Microsoft Cloud</a></li>
+          <li><a href="#">Microsoft Security</a></li>
+          <li><a href="#">Azure</a></li>
+          <li><a href="#">Dynamics 365</a></li>
+          <li><a href="#">Microsoft 365</a></li>
+          <li><a href="#">Microsoft Advertising</a></li>
+          <li><a href="#">Microsoft Teams</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Developer &amp; IT</h4>
+        <ul>
+          <li><a href="#">Developer Center</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Microsoft Learn</a></li>
+          <li><a href="#">Microsoft Tech Community</a></li>
+          <li><a href="#">Azure Marketplace</a></li>
+          <li><a href="#">AppSource</a></li>
+          <li><a href="#">Visual Studio</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">About Microsoft</a></li>
+          <li><a href="#">Company news</a></li>
+          <li><a href="#">Privacy at Microsoft</a></li>
+          <li><a href="#">Investors</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-legal">
+      <div class="locale-left">
+        <span>&#127760; English (India)</span>
+        <a href="#">Your Privacy Choices</a>
+        <a href="#">Consumer Health Privacy</a>
+      </div>
+      <div class="legal-right">
+        <a href="#">Contact Microsoft</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms of use</a>
+        <a href="#">Trademarks</a>
+        <a href="#">About our ads</a>
+        <span>&copy; Microsoft 2026</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
